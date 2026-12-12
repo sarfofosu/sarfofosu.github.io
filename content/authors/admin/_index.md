@@ -46,7 +46,7 @@ education:
 social:
 - icon: envelope
   icon_pack: fas
-  link: mailto:emmanuel_sarfofosu1@baylor.edu
+  link: mailto:esarfofosu@uwlax.edu
 # - icon: twitter
 #   icon_pack: fab
 #   link: 
@@ -86,14 +86,9 @@ I am an Assistant Professor of Statistics at the University of Wisconsin-La Cros
 
 I hold a Master of Science in Statistics from Montana State University, where I worked under [Dr. Mark Greenwood](https://math.montana.edu/directory/faculty/1524138/mark-greenwood), and a Bachelor's degree in Actuarial Science from Kwame Nkrumah University of Science and Technology (KNUST) in Ghana, where I was born and raised in the Ashanti region.
 
-My current research develops computationally efficient spatial statistical methods with applications in genomics and public health. I enjoy mentoring undergraduate and master's students in research that leads to conference presentations and publications, and I welcome collaborations with researchers who need rigorous, scalable spatial methods.
-
-
-**Professional Interests**
+My current research develops computationally efficient spatial statistical methods with applications in genomics and public health. I enjoy mentoring undergraduate and graduate students in research that leads to conference presentations and publications, and I welcome collaborations with researchers who need rigorous, scalable spatial and statistical methods.
 
 My professional interests center on developing scalable methods for large spatial data. In genomics, I am interested in spatial biomarkers that link tissue architecture to patient outcomes. In public health, I am interested in environmental exposure mapping, rural health and the geography of chronic disease. I also value mentoring undergraduate and master's students in research, and I enjoy interdisciplinary collaboration and statistical consulting that bring rigorous statistical tools to real scientific and health questions.
-
-**Beyond Academia**
 
 Beyond my academic and research pursuits, I am a passionate music enthusiast and enjoy spending time with my wife, and family. I also love watching soccer (proud Manchester United fan) and basketball, which provide a perfect balance to my research and studies.
 
