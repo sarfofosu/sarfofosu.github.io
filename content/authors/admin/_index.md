@@ -6,30 +6,30 @@ title: Emmanuel Sarfo Fosu
 superuser: true
 
 # Role/position/tagline
-role: PhD Candidate in Statistics
+role: Assistant Professor of Statistics
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Baylor University
-  url: https://statistics.artsandsciences.baylor.edu/
+- name: University of Wisconsin-La Crosse
+  url: https://www.uwlax.edu/
 
 # Short bio (displayed in user profile at end of posts)
 bio: ""
 
 # Interests to show in About widget
 interests:
-- Statistical Genetics and Genomics
-- Spatial disease mapping & Data Harmonization
-- Biostatistics & Survival Analysis
-- Statistics in Public Health & Forensic
-- Statistical Machine Learning
+- Spatial statistics and spatial modeling
+- Spatial transcriptomics and spatial omics
+- Public health and environmental statistics
+- Survival analysis
+- High-dimensional data analysis and statistical computing
 
 # Education to show in About widget
 education:
   courses:
-  - course: PhD Statistics
+  - course: PhD Statistical Science
     institution: Baylor University, Waco-TX
-    year: 2026 (Expected)
+    year: 2026
     
   - course: MSc Statistics
     institution: Montana State University, Bozeman-MT
@@ -56,7 +56,7 @@ social:
   link: https://scholar.google.com/citations?hl=en&authuser=1&user=GOd-3z8AAAAJ
 - icon: github
   icon_pack: fab
-  link: https://github.com/sarfogate
+  link: https://github.com/sarfofosu
 - icon: linkedin
   icon_pack: fab
   link: https://www.linkedin.com/in/emmanuel-sarfo-fosu/
@@ -80,11 +80,25 @@ user_groups:
 - Teachers
 ---
 
-  I am currently a 4th-year PhD candidate in the [Statistics Science program](https://statistics.artsandsciences.baylor.edu/) at Baylor University, located in Waco, TX. My academic journey began in the Ashanti region of Ghana, where I was born and raised. I earned my Bachelor’s degree in Actuarial Science from Kwame Nkrumah University of Science and Technology (KNUST). Following this, I pursued and obtained a Master of Science degree in Statistics from Montana State University, under the esteemed supervision of [Dr. Mark Greenwood](https://math.montana.edu/directory/faculty/1524138/mark-greenwood).
+**Brief Biography**
 
-  At Baylor University, I am privileged to work under the guidance of [Dr. Joon J. Song](https://statistics.artsandsciences.baylor.edu/person/dr-joon-jin-song) and [Dr. Thierry Chekouo](https://sites.google.com/site/chekouoresearch/home?authuser=0). My current research is centered on the application of spatial methodology in modeling predictions within symbolic data, as well as the detection of spatially expressed genes in spatial transcriptomic analysis. Through these research, I aim to contribute to advancements in statistical science and its applications in biomedical and genomic studies.
+I am an Assistant Professor of Statistics at the University of Wisconsin-La Crosse, where I teach undergraduate and graduate courses and lead research in spatial statistics. I earned my PhD in Statistical Science from Baylor University under the guidance of [Dr. Joon J. Song](https://statistics.artsandsciences.baylor.edu/person/dr-joon-jin-song) and [Dr. Thierry Chekouo](https://sites.google.com/site/chekouoresearch/home?authuser=0). My dissertation, *Advances in spatial modeling for complex data with applications to symbolic data and spatial transcriptomics*, developed spatial data harmonization models for network data, multi-resolution downscaling methods and hierarchical models to detect spatially expressed genes. At Baylor's Statistical Consulting Center, I led and supported interdisciplinary projects in clinical research, public health, epidemiology, psychology, business analytics and the social sciences.
 
-  Beyond my academic and research pursuits, I am a passionate music enthusiast and enjoy spending time with my partner, friends, and family. I also love watching soccer and basketball, which provide a perfect balance to my research and studies.
+I hold a Master of Science in Statistics from Montana State University, where I worked under [Dr. Mark Greenwood](https://math.montana.edu/directory/faculty/1524138/mark-greenwood), and a Bachelor's degree in Actuarial Science from Kwame Nkrumah University of Science and Technology (KNUST) in Ghana, where I was born and raised in the Ashanti region.
+
+My current research develops computationally efficient spatial statistical methods with applications in genomics and public health. I enjoy mentoring undergraduate and master's students in research that leads to conference presentations and publications, and I welcome collaborations with researchers who need rigorous, scalable spatial methods.
+
+**Areas of Specialization**
+
+- Spatial statistics and spatial modeling
+- Spatial transcriptomics and spatial omics
+- Public health and environmental statistics
+- Survival analysis
+- High-dimensional data analysis and statistical computing
+
+**Professional Interests**
+
+My professional interests center on developing scalable methods for large spatial data. In genomics, I am interested in spatial biomarkers that link tissue architecture to patient outcomes. In public health, I am interested in environmental exposure mapping, rural health and the geography of chronic disease. I also value mentoring undergraduate and master's students in research, and I enjoy interdisciplinary collaboration and statistical consulting that bring rigorous statistical tools to real scientific and health questions.
 
 
 
