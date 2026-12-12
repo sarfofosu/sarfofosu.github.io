@@ -100,7 +100,9 @@ My current research develops computationally efficient spatial statistical metho
 
 My professional interests center on developing scalable methods for large spatial data. In genomics, I am interested in spatial biomarkers that link tissue architecture to patient outcomes. In public health, I am interested in environmental exposure mapping, rural health and the geography of chronic disease. I also value mentoring undergraduate and master's students in research, and I enjoy interdisciplinary collaboration and statistical consulting that bring rigorous statistical tools to real scientific and health questions.
 
+**Beyond Academia**
 
+Beyond my academic and research pursuits, I am a passionate music enthusiast and enjoy spending time with my wife, and family. I also love watching soccer (proud Manchester United fan) and basketball, which provide a perfect balance to my research and studies.
 
 
 
