@@ -1,5 +1,5 @@
 ---
-title: "Network Harmonization of Spatial Interval Valued Data."
+title: "Network Harmonization of Spatial Interval-Valued Data"
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here 
@@ -7,8 +7,9 @@ title: "Network Harmonization of Spatial Interval Valued Data."
 authors:
 - admin
 - Soorok Ryu
+- Kyo Sun Lim
 - GyuWon Lee
-- Joon Song
+- Joon Jin Song
 
 draft: false
 
@@ -17,22 +18,22 @@ draft: false
 # - "Equal contribution"
 # - "Equal contribution"
 
-date: "2024-08-01T00:00:00Z"
-doi: ""
+date: "2026-07-10T00:00:00Z"
+doi: "10.1007/s00477-026-03301-3"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2024-08-01T00:00:00Z"
+publishDate: "2026-07-10T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
 publication_types: 
- - "4"
+ - "2"
 
 # Publication name and optional abbreviated publication name.
-publication: ''
-publication_short: ''
+publication: '*Stochastic Environmental Research and Risk Assessment*, 40, 180'
+publication_short: '*Stoch Environ Res Risk Assess*'
 
 abstract: Merging spatial data from different networks can offer several advantages, including accurate prediction and reduced uncertainty. However, data are often collected in different ways, resulting in heterogeneity among networks. Data Harmonization is a statistical approach for merging diverse datasets to ensure compatibility and consistency. In the last decades, vast and complex datasets have been frequently generated. These datasets are typically too large and dynamic to be effectively managed and analyzed using traditional methods. Symbolic data analysis has recently been employed to simplify analysis and summarize information from data instead of using large data sets while retaining as much information as possible. In this study, we propose a harmonized kriging for spatial interval-valued data to perform efficient and accurate prediction for large volumes of spatial data. A simulation study illustrates the superiority of the proposed method as compared to kriging with pooled or referenced data. We demonstrate the application of harmonized kriging using interval-valued temperature data from three distinct monitoring networks in South Korea.
 
@@ -82,4 +83,3 @@ image:
 #   Otherwise, set `slides: ""`.
 slides: example
 ---
-
