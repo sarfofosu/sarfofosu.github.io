@@ -88,13 +88,6 @@ I hold a Master of Science in Statistics from Montana State University, where I 
 
 My current research develops computationally efficient spatial statistical methods with applications in genomics and public health. I enjoy mentoring undergraduate and master's students in research that leads to conference presentations and publications, and I welcome collaborations with researchers who need rigorous, scalable spatial methods.
 
-**Areas of Specialization**
-
-- Spatial statistics and spatial modeling
-- Spatial transcriptomics and spatial omics
-- Public health and environmental statistics
-- Survival analysis
-- High-dimensional data analysis and statistical computing
 
 **Professional Interests**
 
