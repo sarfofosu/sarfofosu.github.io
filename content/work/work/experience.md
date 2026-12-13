@@ -31,7 +31,7 @@ experience:
     company_url: https://www.uwlax.edu/
     company_logo: uwl
     location: La Crosse WI
-    date_start: '2026-08-01'
+    date_start: '2026-08-24'
     date_end: ''
     description: |2-
 
@@ -43,7 +43,7 @@ experience:
     company_logo: BU
     location: Waco TX
     date_start: '2021-07-12'
-    date_end: ''
+    date_end: '2026-07-31'
     description: |2-
     
         * Provide statistical consulting, collaborate on research grants, analyze data for corporate organizations, and assist with research reports.
@@ -54,7 +54,7 @@ experience:
     company_logo: BU
     location: Waco TX
     date_start: '2022-08-12'
-    date_end: 
+    date_end: '2026-07-31'
     description: |2-
     
         * Teach Introductory Statistics, design assignments, hold office hours, and develop learning resources to foster student engagement and success.
