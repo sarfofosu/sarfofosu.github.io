@@ -15,7 +15,7 @@ font_size: S
 site_type: Person
 local_business_type: ''
 org_name: ''
-description: 'Doctoral Candidate in Statistics at Baylor University, Waco, TX'
+description: 'Assistant Professor of Statistics at the University of Wisconsin-La Crosse, La Crosse, WI'
 twitter: ''
 
 # Contact (edit or remove options as required)
@@ -24,8 +24,8 @@ twitter: ''
 #phone: 888 888 88 88
 address:
 #  street: 450 Serra Mall
-  city: Waco
-  region: TX
+  city: La Crosse
+  region: WI
 #  postcode: '94305'
 #  country: United States
 #  country_code: US
@@ -35,7 +35,7 @@ address:
 #directions: Enter Building 1 and take the stairs to Office 200 on Floor 2
 office_hours:
  # - 'Monday 10:00 to 13:00'
-  - 'Thursday 16:00 to 18:00'
+ # - 'Thursday 16:00 to 18:00'
 # appointment_url: 'https://calendly.com/bosafoagyare/'
 contact_links:
 #  - icon: twitter
@@ -89,7 +89,7 @@ privacy_pack: false
 edit_page:
   repo_url: ''
   content_dir: ''
-  repo_branch: main
+  repo_branch: master
   editable:
     page: false
     post: false
@@ -151,8 +151,8 @@ map:
   api_key: ''
   zoom: 15
 marketing:
-  google_analytics: 'UA-200851324-1'
-  google_tag_manager: 'G-GPL6087QSL'
+  google_analytics: 'G-SRBNL43XDR'
+  google_tag_manager: ''
   google_site_verification: ''
   baidu_site_verification: ''
   baidu_tongji: ''
