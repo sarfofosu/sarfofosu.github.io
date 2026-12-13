@@ -24,6 +24,15 @@ design:
   columns: "1" 
 ---
 
+### Assistant Professor, University of Wisconsin - La Crosse, La Crosse WI
+- STAT 145 - Elementary Statistics
+                
+    - Fall 2026 & Spring 2027
+      
+- STAT 444/544 - Environmental Statistics
+                
+    - Spring 2027
+
 ### Teacher of Record, Baylor University, Waco TX
 - STAT 1380 - Elementary Statistics
                 
