@@ -29,6 +29,7 @@ experience:
   - title: Assistant Professor of Statistics
     company: Department of Mathematics and Statistics, University of Wisconsin-La Crosse
     company_url: https://www.uwlax.edu/
+    company_logo: uwl
     location: La Crosse WI
     date_start: '2026-08-01'
     date_end: ''
