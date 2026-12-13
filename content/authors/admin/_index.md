@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Emmanuel Sarfo Fosu
+title: Emmanuel Sarfo Fosu, Ph.D.
 
 # Is this the primary user of the site?
 superuser: true
