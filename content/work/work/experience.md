@@ -26,6 +26,16 @@ date_format: Jan 2006
 #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 experience:
 
+  - title: Assistant Professor of Statistics
+    company: Department of Mathematics and Statistics, University of Wisconsin-La Crosse
+    company_url: https://www.uwlax.edu/
+    location: La Crosse WI
+    date_start: '2026-08-01'
+    date_end: ''
+    description: |2-
+
+        * Teach undergraduate and graduate statistics courses, lead research in spatial statistics for genomics and public health, and mentor undergraduate and master's students in research.
+
   - title: Graduate Research Assistant and Consultant
     company: Statistical Science Dept., Baylor University
     company_url: https://statistics.artsandsciences.baylor.edu/
